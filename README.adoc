@@ -3,4 +3,8 @@
 :toc-placement:
 :toclevels: 3
 
-Spring Boot 3.5 released on 
+Spring Boot 3.5 released on
+
+== Breaking
+
+As of version 3.5 the `spring-boot-parent` module is no longer published, so make sure that if you were using it that you replace it with your own dependency management!
