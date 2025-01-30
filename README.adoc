@@ -17,3 +17,7 @@ As of version 3.5 the `spring-boot-parent` module is no longer published, so mak
 
 In previous Spring Boot versions some `.enabled` properties treated any non-false value as true.
 As of 3.5 these properties have become stricter and must now be either `true` or `false`.
+
+=== Profile names
+
+These can now only contain letters, digits, dashes and underscores and can no longer begin with a dash or underscore.
