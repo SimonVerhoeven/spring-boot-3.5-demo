@@ -7,4 +7,13 @@ Spring Boot 3.5 released on
 
 == Breaking
 
+There are some breaking changes that we need to keep in mind.
+
+=== No more public parent
+
 As of version 3.5 the `spring-boot-parent` module is no longer published, so make sure that if you were using it that you replace it with your own dependency management!
+
+=== Boolean configuration properties
+
+In previous Spring Boot versions some `.enabled` properties treated any non-false value as true.
+As of 3.5 these properties have become stricter and must now be either `true` or `false`.
