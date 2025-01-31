@@ -5,7 +5,7 @@
 
 Spring Boot 3.5 released on
 
-== Breaking
+== Upgrading
 
 There are some breaking changes that we need to keep in mind.
 
@@ -21,3 +21,8 @@ As of 3.5 these properties have become stricter and must now be either `true` or
 === Profile names
 
 These can now only contain letters, digits, dashes and underscores and can no longer begin with a dash or underscore.
+
+=== Redis
+
+* `spring.data.redis.database` is now ignored when `spring.data.redis.url` is configured bringing it in line with the host, port, username, and password properties.
+* `spring.data.redis.url` is now use to determine the database to use, if absent the default of `9` is used
