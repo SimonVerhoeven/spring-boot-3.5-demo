@@ -32,6 +32,15 @@ These can now only contain letters, digits, dashes and underscores and can no lo
 * We can now ignore properties through `META-INF/additional-spring-configuration-metadata.json` when using the `spring-boot-configuration-processor`, that certain properties have been ignored will also be tracked in `spring-configuration-metadata.json`
 * A new `@ConditionalOnBooleanProperty` annotation has been added
 * `@ConditionalOnProperty` and `@ConditionalOnBooleanProperty` are now `@Repeatable` through `ConditionalOnProperties` and `@ConditionalOnBooleanProperties` respectively.
+* We can now load multiple properties from a single environment variable by prefixing it with the `env:` prefix.
+
+    Let's say we have an environment variable called `MULTILINE_CONFIGURATION` with the value:
+
+    ml.val1=value1
+    ml.val2=value2
+
+    Which we can then leverage in our properties as:
+    my.multilineproperty=env:MULTILINE_CONFIGURATION
 
 * Vibur DBCP Connection pool using a DataSourceBuilder is now supported
 * The Redis Lettuce `ReadFrom` can now be configured using the `spring.data.redis.lettuce.read-from` property
