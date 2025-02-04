@@ -38,7 +38,7 @@ These can now only contain letters, digits, dashes and underscores and can no lo
 * Jackson modules that were added before the auto-configuration was executed rather than overriding them.
 * The actuator’s process info contributor now contains virtual thread information when running on JDK 24 or later.
 * During Logback initialiation Spring Boot now installs a logback `OnErrorConsoleStatusListener` to print error messages if needed.
-* `@ConditionalOnProperty` and `@ConditionalOnBooleanProperty` are now `@Repeatable`
+* `@ConditionalOnProperty` and `@ConditionalOnBooleanProperty` are now `@Repeatable` through `ConditionalOnProperties` and `@ConditionalOnBooleanProperties` respectively.
 
 == Thoughts
 
