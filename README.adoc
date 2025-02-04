@@ -37,7 +37,7 @@ These can now only contain letters, digits, dashes and underscores and can no lo
 * If a TaskDecorator bean is present, it is associated to scheduled tasks. ThreadPoolTaskSchedulerBuilder has been updated so that it is applied for programmatic schedulers created by the auto-configured builder. TODO: REWORD
 * Jackson modules that were added before the auto-configuration was executed rather than overriding them.
 * The actuator’s process info contributor now contains virtual thread information when running on JDK 24 or later.
-* During Logback initialiation Spring Boot now installs a logback `OnErrorConsoleStatusListener` to print error messages if needed.
+* During Logback initialization Spring Boot now installs a logback `OnErrorConsoleStatusListener` to print error messages if needed.
 * `@ConditionalOnProperty` and `@ConditionalOnBooleanProperty` are now `@Repeatable` through `ConditionalOnProperties` and `@ConditionalOnBooleanProperties` respectively.
 
 == Thoughts
