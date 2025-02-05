@@ -56,6 +56,10 @@ If configured, we also need to adapt `management.prometheus.metrics.export.pushg
 * Jackson modules that were added before the auto-configuration was executed rather than overriding them.
 * The actuator’s process info contributor now contains virtual thread information when running on JDK 24 or later.
 * During Logback initialization Spring Boot now installs a logback `OnErrorConsoleStatusListener` to print error messages if needed.
+* Three new properties have been introduced for Prometheus pushgateway:
+- `management.prometheus.metrics.export.pushgateway.format` which can be set to `text` to push our metrics as plain text rather than using protobuf
+- `management.prometheus.metrics.export.pushgateway.scheme` to configure the scheme, so we can configure `https` to use SSL when pushing our metrics
+- `management.prometheus.metrics.export.pushgateway.token` to use token-based authentication rather than username and password
 
 == Thoughts
 
