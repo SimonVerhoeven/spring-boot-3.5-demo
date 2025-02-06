@@ -64,6 +64,8 @@ If configured, we also need to adapt `management.prometheus.metrics.export.pushg
 
 == Thoughts
 
+Spring Boot 3.5 continues the push to make its configuration more consistent and predictable which certainly helps the onboarding process. Of note are the Prometheus changes and the `spring-boot-parent` no longer being published.
+
 == References
 
 * https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-3.4-Release-Notes[The official release notes]
