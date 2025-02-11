@@ -62,6 +62,12 @@ If configured, we also need to adapt `management.prometheus.metrics.export.pushg
 - `management.prometheus.metrics.export.pushgateway.token` to use token-based authentication rather than username and password
 * We can now trigger Quartz jobs by sending an HTTP POST to the actuator endpoint at the `/actuator/quartz/jobs/\{groupName}/\{jobName}` URL. For reference, see the https://docs.spring.io/spring-boot/3.5-SNAPSHOT/api/rest/actuator/quartz.html#quartz.trigger-job[quartz trigger-job documentation]
 
+=== Structured logging
+
+We can can now configure the format of the stack trace output through the `logging.structured.json.stacktrace.*` properties. It might for example be useful to limit the length dependent on your needs.
+
+For details please refer to the https://docs.spring.io/spring-boot/3.5/index.html/reference/features/logging.html#features.logging.structured.customizing-stack-traces[reference documentation].
+
 == Thoughts
 
 Spring Boot 3.5 continues the push to make its configuration more consistent and predictable which certainly helps the onboarding process. Of note are the Prometheus changes and the `spring-boot-parent` no longer being published.
