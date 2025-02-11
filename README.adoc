@@ -68,6 +68,15 @@ We can can now configure the format of the stack trace output through the `loggi
 
 For details please refer to the https://docs.spring.io/spring-boot/3.5/index.html/reference/features/logging.html#features.logging.structured.customizing-stack-traces[reference documentation].
 
+=== Trace Ids in HTTP response headers
+
+When your application uses Micrometer Observations with tracing enabled, you can now automatically add trace IDs (if present) as a `X-Trace-Id` HTTP response header using the following configuration.
+
+[source,properties]
+----
+management.observations.http.server.requests.write-trace-header=true
+----
+
 == Thoughts
 
 Spring Boot 3.5 continues the push to make its configuration more consistent and predictable which certainly helps the onboarding process. Of note are the Prometheus changes and the `spring-boot-parent` no longer being published.
