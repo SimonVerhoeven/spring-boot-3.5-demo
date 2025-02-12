@@ -61,6 +61,7 @@ If configured, we also need to adapt `management.prometheus.metrics.export.pushg
 - `management.prometheus.metrics.export.pushgateway.scheme` to configure the scheme, so we can configure `https` to use SSL when pushing our metrics
 - `management.prometheus.metrics.export.pushgateway.token` to use token-based authentication rather than username and password
 * We can now trigger Quartz jobs by sending an HTTP POST to the actuator endpoint at the `/actuator/quartz/jobs/\{groupName}/\{jobName}` URL. For reference, see the https://docs.spring.io/spring-boot/3.5-SNAPSHOT/api/rest/actuator/quartz.html#quartz.trigger-job[quartz trigger-job documentation]
+* `SanitizingFunction` now has convenience builder methods
 
 === Structured logging
 
