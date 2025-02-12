@@ -65,7 +65,7 @@ If configured, we also need to adapt `management.prometheus.metrics.export.pushg
 
 === Structured logging
 
-We can can now configure the format of the stack trace output through the `logging.structured.json.stacktrace.*` properties. It might for example be useful to limit the length dependent on your needs.
+We can now configure the format of the stack trace output through the `logging.structured.json.stacktrace.*` properties. It might for example be useful to limit the length dependent on your needs.
 
 For details please refer to the https://docs.spring.io/spring-boot/3.5/index.html/reference/features/logging.html#features.logging.structured.customizing-stack-traces[reference documentation].
 
