@@ -35,34 +35,6 @@ If configured, we also need to adapt `management.prometheus.metrics.export.pushg
 
 == New
 
-* We can now ignore properties through `META-INF/additional-spring-configuration-metadata.json` when using the `spring-boot-configuration-processor`, that certain properties have been ignored will also be tracked in `spring-configuration-metadata.json`
-* A new `@ConditionalOnBooleanProperty` annotation has been added
-* `@ConditionalOnProperty` and `@ConditionalOnBooleanProperty` are now `@Repeatable` through `ConditionalOnProperties` and `@ConditionalOnBooleanProperties` respectively.
-* We can now load multiple properties from a single environment variable by prefixing it with the `env:` prefix.
-
-    Let's say we have an environment variable called `MULTILINE_CONFIGURATION` with the value:
-
-    ml.val1=value1
-    ml.val2=value2
-
-    Which we can then leverage in our properties as:
-    my.multilineproperty=env:MULTILINE_CONFIGURATION
-
-* The default Spring MVC content types can now be configured through the new property `spring.mvc.contentnegotiation.default-content-types`.
-* Vibur DBCP Connection pool using a DataSourceBuilder is now supported
-* The Redis Lettuce `ReadFrom` can now be configured using the `spring.data.redis.lettuce.read-from` property
-* Spring Boot Actuator now also publishes metrics for SSL bundles including the chain count with their status and how long remains into each certificate chain expires
-* If a TaskDecorator bean is present, it is associated to scheduled tasks. ThreadPoolTaskSchedulerBuilder has been updated so that it is applied for programmatic schedulers created by the autoconfigured builder. TODO: REWORD
-* Jackson modules that were added before the autoconfiguration was executed rather than overriding them.
-* The actuator’s process info contributor now contains virtual thread information when running on JDK 24 or later.
-* During Logback initialization Spring Boot now installs a logback `OnErrorConsoleStatusListener` to print error messages if needed.
-* Three new properties have been introduced for Prometheus pushgateway:
-- `management.prometheus.metrics.export.pushgateway.format` which can be set to `text` to push our metrics as plain text rather than using protobuf
-- `management.prometheus.metrics.export.pushgateway.scheme` to configure the scheme, so we can configure `https` to use SSL when pushing our metrics
-- `management.prometheus.metrics.export.pushgateway.token` to use token-based authentication rather than username and password
-* We can now trigger Quartz jobs by sending an HTTP POST to the actuator endpoint at the `/actuator/quartz/jobs/\{groupName}/\{jobName}` URL. For reference, see the https://docs.spring.io/spring-boot/3.5-SNAPSHOT/api/rest/actuator/quartz.html#quartz.trigger-job[quartz trigger-job documentation]
-* `SanitizingFunction` now has convenience builder methods
-
 === Structured logging
 
 We can now configure the format of the stack trace output through the `logging.structured.json.stacktrace.*` properties. It might for example be useful to limit the length dependent on your needs.
@@ -77,6 +49,38 @@ When your application uses Micrometer Observations with tracing enabled, you can
 ----
 management.observations.http.server.requests.write-trace-header=true
 ----
+
+=== Properties
+
+* A new `@ConditionalOnBooleanProperty` annotation has been added
+* We can now ignore properties through `META-INF/additional-spring-configuration-metadata.json` when using the `spring-boot-configuration-processor`, the fact that certain properties have been ignored will also be tracked in `spring-configuration-metadata.json`
+* We can now load multiple properties from a single environment variable by prefixing it with the `env:` prefix.
+
+    Let's say we have an environment variable called `MULTILINE_CONFIGURATION` with the value:
+
+    ml.val1=value1
+    ml.val2=value2
+
+    Which we can then leverage in our properties as:
+    my.multilineproperty=env:MULTILINE_CONFIGURATION
+* The default Spring MVC content types can now be configured through the new property `spring.mvc.contentnegotiation.default-content-types`.
+* The Redis Lettuce `ReadFrom` can now be configured using the `spring.data.redis.lettuce.read-from` property
+* Three new properties have been introduced for Prometheus pushgateway:
+- `management.prometheus.metrics.export.pushgateway.format` which can be set to `text` to push our metrics as plain text rather than using protobuf
+- `management.prometheus.metrics.export.pushgateway.scheme` to configure the scheme, so we can configure `https` to use SSL when pushing our metrics
+- `management.prometheus.metrics.export.pushgateway.token` to use token-based authentication rather than username and password
+
+=== Varia
+
+* `@ConditionalOnProperty` and `@ConditionalOnBooleanProperty` are now `@Repeatable` through `ConditionalOnProperties` and `@ConditionalOnBooleanProperties` respectively.
+* Vibur DBCP Connection pool using a DataSourceBuilder is now supported
+* Spring Boot Actuator now also publishes metrics for SSL bundles including the chain count with their status and how long remains into each certificate chain expires
+* If a TaskDecorator bean is present, it is associated to scheduled tasks. ThreadPoolTaskSchedulerBuilder has been updated so that it is applied for programmatic schedulers created by the autoconfigured builder. TODO: REWORD
+* Jackson modules that were added before the autoconfiguration was executed rather than overriding them.
+* The actuator’s process info contributor now contains virtual thread information when running on JDK 24 or later.
+* During Logback initialization Spring Boot now installs a logback `OnErrorConsoleStatusListener` to print error messages if needed.
+* We can now trigger Quartz jobs by sending an HTTP POST to the actuator endpoint at the `/actuator/quartz/jobs/\{groupName}/\{jobName}` URL. For reference, see the https://docs.spring.io/spring-boot/3.5-SNAPSHOT/api/rest/actuator/quartz.html#quartz.trigger-job[quartz trigger-job documentation]
+* `SanitizingFunction` now has convenience builder methods
 
 == Thoughts
 
