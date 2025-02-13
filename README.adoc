@@ -70,6 +70,12 @@ management.observations.http.server.requests.write-trace-header=true
 - `management.prometheus.metrics.export.pushgateway.scheme` to configure the scheme, so we can configure `https` to use SSL when pushing our metrics
 - `management.prometheus.metrics.export.pushgateway.token` to use token-based authentication rather than username and password
 
+=== Mappings actuator endpoint
+
+https://docs.spring.io/spring-framework/6.2/reference/web/webmvc-functional.html[WebMvc.fn router functions] are now included in the mappings actuator endpoint.
+If you're curious about the response structure I recommend checking out the https://docs.spring.io/spring-boot/3.5/api/rest/actuator/mappings.html#mappings.retrieving.response-structure-dispatcher-servlets[Actuator REST API documentation].
+
+
 === Varia
 
 * `@ConditionalOnProperty` and `@ConditionalOnBooleanProperty` are now `@Repeatable` through `ConditionalOnProperties` and `@ConditionalOnBooleanProperties` respectively.
