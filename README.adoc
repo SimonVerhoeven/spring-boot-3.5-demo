@@ -91,6 +91,7 @@ If you're curious about the response structure I recommend checking out the http
 * We can now implement `@ConfigurationPropertiesBinding` annotated `@Bean` methods as lambdas.
 * Generic types from converter `@Bean` methods are now detected by ApplicationConversionService`.
 * A https://docs.micrometer.io/micrometer/reference/reference/jvm.html#_java_21_metrics[VirtualThreadsMetrics] bean is now autoconfigured if `io.micrometer:micrometer-java21` is on the classpath
+* `EndpointRequest` for both servlet and reactive stacks now supports matching on HTTP method.
 
 == Thoughts
 
