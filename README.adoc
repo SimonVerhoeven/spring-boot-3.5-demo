@@ -76,6 +76,19 @@ management.observations.http.server.requests.write-trace-header=true
 https://docs.spring.io/spring-framework/6.2/reference/web/webmvc-functional.html[WebMvc.fn router functions] are now included in the mappings actuator endpoint.
 If you're curious about the response structure I recommend checking out the https://docs.spring.io/spring-boot/3.5/api/rest/actuator/mappings.html#mappings.retrieving.response-structure-dispatcher-servlets[Actuator REST API documentation].
 
+=== SSL support for Service connections,
+
+Client side SSL support has been added for the following service connections:
+
+* Cassandra
+* Couchbase
+* Elasticsearch
+* Kafka
+* MongoDB
+* RabbitMQ
+* Redis
+* Testcontainers through https://docs.spring.io/spring-boot/3.5-SNAPSHOT/reference/testing/testcontainers.html#testing.testcontainers.service-connections.ssl[new annotations]
+* Docker compose through https://docs.spring.io/spring-boot/3.5-SNAPSHOT/reference/features/dev-services.html#features.dev-services.docker-compose.ssl[labels].
 
 === Varia
 
