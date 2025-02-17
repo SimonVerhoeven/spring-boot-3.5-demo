@@ -70,6 +70,8 @@ management.observations.http.server.requests.write-trace-header=true
 *-* `management.prometheus.metrics.export.pushgateway.scheme` to configure the scheme, so we can configure `https` to use SSL when pushing our metrics
 *-* `management.prometheus.metrics.export.pushgateway.token` to use token-based authentication rather than username and password
 * A `spring.r2dbc.pool.acquire-retry` has been added
+* `management.server.accesslog.prefix` has been renamed to `management.server.{server}.accesslog.prefix` (`{server}` can be `jetty`, `tomcat` or `undertow`)
+*
 
 === Mappings actuator endpoint
 
