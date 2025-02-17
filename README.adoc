@@ -67,8 +67,8 @@ management.observations.http.server.requests.write-trace-header=true
 * The Redis Lettuce `ReadFrom` can now be configured using the `spring.data.redis.lettuce.read-from` property
 * Three new properties have been introduced for Prometheus pushgateway:
 - `management.prometheus.metrics.export.pushgateway.format` which can be set to `text` to push our metrics as plain text rather than using protobuf
-- `management.prometheus.metrics.export.pushgateway.scheme` to configure the scheme, so we can configure `https` to use SSL when pushing our metrics
-- `management.prometheus.metrics.export.pushgateway.token` to use token-based authentication rather than username and password
+*-* `management.prometheus.metrics.export.pushgateway.scheme` to configure the scheme, so we can configure `https` to use SSL when pushing our metrics
+*-* `management.prometheus.metrics.export.pushgateway.token` to use token-based authentication rather than username and password
 * A `spring.r2dbc.pool.acquire-retry` has been added
 
 === Mappings actuator endpoint
