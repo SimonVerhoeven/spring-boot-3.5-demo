@@ -71,7 +71,8 @@ management.observations.http.server.requests.write-trace-header=true
 *-* `management.prometheus.metrics.export.pushgateway.token` to use token-based authentication rather than username and password
 * A `spring.r2dbc.pool.acquire-retry` has been added
 * `management.server.accesslog.prefix` has been renamed to `management.server.{server}.accesslog.prefix` (`{server}` can be `jetty`, `tomcat` or `undertow`)
-*
+* The time between Kafka authentication attemps after an an exception can now be configured through: `spring.kafka.listener.auth-exception-retry-interval`.
+
 
 === Mappings actuator endpoint
 
