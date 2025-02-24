@@ -9,7 +9,7 @@
 	<description>Demo project for Spring Boot 3.5</description>
 	<properties>
 		<java.version>22</java.version>
-		<spring.boot.version>3.5.0-M1</spring.boot.version>
+		<spring.boot.version>3.5.0-M3</spring.boot.version>
 	</properties>
 	<dependencies>
 		<dependency>
