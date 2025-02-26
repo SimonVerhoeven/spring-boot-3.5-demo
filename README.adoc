@@ -109,6 +109,7 @@ Client side SSL support has been added for the following service connections:
 * A https://docs.micrometer.io/micrometer/reference/reference/jvm.html#_java_21_metrics[VirtualThreadsMetrics] bean is now autoconfigured if `io.micrometer:micrometer-java21` is on the classpath
 * `EndpointRequest` for both servlet and reactive stacks now supports matching on HTTP method.
 * An `ObjectDirectoryMapper` bean is now autoconfigured and used internally by `LdapTemplate`.
+* The Cloud Native Buildpacks integration logging has been enhanced.
 
 == Thoughts
 
