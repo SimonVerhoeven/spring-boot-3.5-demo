@@ -110,6 +110,7 @@ Client side SSL support has been added for the following service connections:
 * `EndpointRequest` for both servlet and reactive stacks now supports matching on HTTP method.
 * An `ObjectDirectoryMapper` bean is now autoconfigured and used internally by `LdapTemplate`.
 * The Cloud Native Buildpacks integration logging has been enhanced.
+* Logback and Log4j2 now use the console character set.
 
 == Thoughts
 
