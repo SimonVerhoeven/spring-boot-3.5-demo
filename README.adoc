@@ -111,7 +111,7 @@ Client side SSL support has been added for the following service connections:
 * An `ObjectDirectoryMapper` bean is now autoconfigured and used internally by `LdapTemplate`.
 * The Cloud Native Buildpacks integration logging has been enhanced.
 * Logback and Log4j2 now use the console character set.
-* The `lldap/lldap` image can now be used with Docker Compose and Testcontainers
+* The `lldap/lldap` image can now be used with Docker Compose and Testcontainers, the latter through `LLdapContainer`
 
 == Thoughts
 
