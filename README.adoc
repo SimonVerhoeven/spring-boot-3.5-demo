@@ -61,8 +61,9 @@ management.observations.http.server.requests.write-trace-header=true
     ml.val1=value1
     ml.val2=value2
 
-    Which we can then leverage in our properties as:
+Which we can then leverage in our properties as:
     my.multilineproperty=env:MULTILINE_CONFIGURATION
+
 * The default Spring MVC content types can now be configured through the new property `spring.mvc.contentnegotiation.default-content-types`.
 * The Redis Lettuce `ReadFrom` can now be configured using the `spring.data.redis.lettuce.read-from` property
 * Three new properties have been introduced for Prometheus pushgateway:
