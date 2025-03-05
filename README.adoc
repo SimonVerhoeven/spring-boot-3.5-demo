@@ -75,6 +75,7 @@ Which we can then leverage in our properties as:
 * The time between Kafka authentication attemps after an an exception can now be configured through: `spring.kafka.listener.auth-exception-retry-interval`.
 * `spring.data.mongodb.protocol` has been added so one can customize the used mongoDB protocol
 *  The `OTEL_RESOURCE_ATTRIBUTES` and `OTEL_SERVICE_NAME` environment variables are now supported, and when configured through configurated properties take precedence over those from the environment variables
+* `spring.graphql.path` is now `spring.graphql.http.path` and `spring.graphql.sse.timeout` has been replaced with `spring.graphql.http.sse.timeout`
 
 === Mappings actuator endpoint
 
