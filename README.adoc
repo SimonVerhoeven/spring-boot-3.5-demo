@@ -79,6 +79,7 @@ Which we can then leverage in our properties as:
 * The `service.group` resource attribute has been deprecated, and will be removed in a future release
 * `spring.graphql.path` is now `spring.graphql.http.path` and `spring.graphql.sse.timeout` has been replaced with `spring.graphql.http.sse.timeout`
 * `OtlpMetricsProperties.url` no longer has a default value (Micrometer still provides its default value)
+* `JdbcTemplate` now has additional configuration properties to enable further customization, namely: `ignoreWarnings`, `skipResultsProcess`, `skipUndeclaredResults`, and `resultsMapCaseInsensitive`
 
 === Mappings actuator endpoint
 
