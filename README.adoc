@@ -115,6 +115,7 @@ Client side SSL support has been added for the following service connections:
 * The Cloud Native Buildpacks integration logging has been enhanced.
 * Logback and Log4j2 now use the console character set.
 * The `lldap/lldap` image can now be used with Docker Compose and Testcontainers, the latter through `LLdapContainer`
+*  Zipkin's `URLConnectionSender` is no longer supported
 
 == Thoughts
 
