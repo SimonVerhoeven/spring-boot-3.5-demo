@@ -80,6 +80,8 @@ Which we can then leverage in our properties as:
 * `spring.graphql.path` is now `spring.graphql.http.path` and `spring.graphql.sse.timeout` has been replaced with `spring.graphql.http.sse.timeout`
 * `OtlpMetricsProperties.url` no longer has a default value (Micrometer still provides its default value)
 * `JdbcTemplate` now has additional configuration properties to enable further customization, namely: `ignoreWarnings`, `skipResultsProcess`, `skipUndeclaredResults`, and `resultsMapCaseInsensitive`
+* `server.tomcat.use-apr` now defaults to `never`, so remember to set the property to `when-available` or `always` if you want to use Tomcat's APR.
+* `management.tracing.opentelemetry.export.*` properties can now be used to configure the span export
 
 === Mappings actuator endpoint
 
@@ -121,6 +123,8 @@ Client side SSL support has been added for the following service connections:
 * The `lldap/lldap` image can now be used with Docker Compose and Testcontainers, the latter through `LLdapContainer`
 * Zipkin's `URLConnectionSender` is no longer supported
 * A custom `BatchSpanProcessor` bean can now be defined
+* `Spring-JDBC` no longer needs to be on the classpath to autoconfigure a datasource if you're not using an embedded database without a connection pool.
+* * Spring Integration's `PollerMetadata` can now be customized through a `PollerMetadataCustomizer`.
 
 == Thoughts
 
