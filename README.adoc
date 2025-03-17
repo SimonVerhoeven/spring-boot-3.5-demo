@@ -102,6 +102,12 @@ Client side SSL support has been added for the following service connections:
 * Testcontainers through https://docs.spring.io/spring-boot/3.5-SNAPSHOT/reference/testing/testcontainers.html#testing.testcontainers.service-connections.ssl[new annotations]
 * Docker compose through https://docs.spring.io/spring-boot/3.5-SNAPSHOT/reference/features/dev-services.html#features.dev-services.docker-compose.ssl[labels].
 
+=== Native test with Maven
+
+The `nativeTest` profile has been brought in sync with `native` to improve the multi-modules project experience.
+As with the `native` profile the Spring Boot the Spring Boot and Native Build tools plugin must be defined in the project for Native test execution to occur.
+
+
 === Varia
 
 * `@ConditionalOnProperty` and `@ConditionalOnBooleanProperty` are now `@Repeatable` through `ConditionalOnProperties` and `@ConditionalOnBooleanProperties` respectively.
