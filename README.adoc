@@ -113,7 +113,8 @@ As with the `native` profile the Spring Boot the Spring Boot and Native Build to
 * `@ConditionalOnProperty` and `@ConditionalOnBooleanProperty` are now `@Repeatable` through `ConditionalOnProperties` and `@ConditionalOnBooleanProperties` respectively.
 * Vibur DBCP Connection pool using a DataSourceBuilder is now supported
 * Spring Boot Actuator now also publishes metrics for SSL bundles including the chain count with their status and how long remains into each certificate chain expires
-* If a TaskDecorator bean is present, it is associated to scheduled tasks. ThreadPoolTaskSchedulerBuilder has been updated so that it is applied for programmatic schedulers created by the autoconfigured builder. TODO: REWORD
+* If there's a `TaskDecorator` bean is present it will now be associated with scheduled tasks.
+* The `ThreadPoolTaskSchedulerBuilder` class has been updated so that it is now applied for programmatic schedulers created by the autoconfigured builder
 * Jackson modules that were added before the autoconfiguration was executed rather than overriding them.
 * The actuator’s process info contributor now contains virtual thread information when running on JDK 24 or later.
 * During Logback initialization Spring Boot now installs a logback `OnErrorConsoleStatusListener` to print error messages if needed.
