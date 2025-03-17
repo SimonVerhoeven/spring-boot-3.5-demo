@@ -125,6 +125,8 @@ Client side SSL support has been added for the following service connections:
 * A custom `BatchSpanProcessor` bean can now be defined
 * `Spring-JDBC` no longer needs to be on the classpath to autoconfigure a datasource if you're not using an embedded database without a connection pool.
 * * Spring Integration's `PollerMetadata` can now be customized through a `PollerMetadataCustomizer`.
+* Garbage collector information has been added to the actuator process info.
+* The process info actuator now also shares garbage collector information.
 
 == Thoughts
 
