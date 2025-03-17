@@ -127,6 +127,7 @@ Client side SSL support has been added for the following service connections:
 * * Spring Integration's `PollerMetadata` can now be customized through a `PollerMetadataCustomizer`.
 * Garbage collector information has been added to the actuator process info.
 * The process info actuator now also shares garbage collector information.
+* The `spring.groovy.template.configuration.\*` properties have been deprecated in favour of those under `spring.groovy.template.*`.
 
 == Thoughts
 
