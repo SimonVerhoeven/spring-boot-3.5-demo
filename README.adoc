@@ -135,6 +135,7 @@ As with the `native` profile the Spring Boot the Spring Boot and Native Build to
 * Garbage collector information has been added to the actuator process info.
 * The process info actuator now also shares garbage collector information.
 * The `spring.groovy.template.configuration.\*` properties have been deprecated in favour of those under `spring.groovy.template.*`.
+* The Maven Mojo `BuildImage` readonly flag to remove Maven warnings has been removed. 
 
 == Thoughts
 
