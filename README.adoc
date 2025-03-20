@@ -50,6 +50,10 @@ When your application uses Micrometer Observations with tracing enabled, you can
 management.observations.http.server.requests.write-trace-header=true
 ----
 
+=== Spring Batch
+
+We can now customize the `JobParametersConverter` used by Spring Batch by defining a bean of that type.
+
 === Properties
 
 * A new `@ConditionalOnBooleanProperty` annotation has been added
@@ -83,6 +87,7 @@ Which we can then leverage in our properties as:
 * `server.tomcat.use-apr` now defaults to `never`, so remember to set the property to `when-available` or `always` if you want to use Tomcat's APR.
 * `management.tracing.opentelemetry.export.*` properties can now be used to configure the span export
 * Setting `server.servlet.session.cookie.same-site` or `server.reactive.session.cookie.same-site` to `omitted` will not omit the `SameSite` attribute can be omitted from the session cookie.
+* `spring.batch.jdbc.validate-transaction-state` allows us to configure whether the transaction state is validated with the default being true thus preserving the current behaviour.
 
 === Mappings actuator endpoint
 
