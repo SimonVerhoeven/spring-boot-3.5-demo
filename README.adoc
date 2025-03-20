@@ -82,6 +82,7 @@ Which we can then leverage in our properties as:
 * `JdbcTemplate` now has additional configuration properties to enable further customization, namely: `ignoreWarnings`, `skipResultsProcess`, `skipUndeclaredResults`, and `resultsMapCaseInsensitive`
 * `server.tomcat.use-apr` now defaults to `never`, so remember to set the property to `when-available` or `always` if you want to use Tomcat's APR.
 * `management.tracing.opentelemetry.export.*` properties can now be used to configure the span export
+* Setting `server.servlet.session.cookie.same-site` or `server.reactive.session.cookie.same-site` to `omitted` will not omit the `SameSite` attribute can be omitted from the session cookie.
 
 === Mappings actuator endpoint
 
@@ -135,7 +136,7 @@ As with the `native` profile the Spring Boot the Spring Boot and Native Build to
 * Garbage collector information has been added to the actuator process info.
 * The process info actuator now also shares garbage collector information.
 * The `spring.groovy.template.configuration.\*` properties have been deprecated in favour of those under `spring.groovy.template.*`.
-* The Maven Mojo `BuildImage` readonly flag to remove Maven warnings has been removed. 
+* The Maven Mojo `BuildImage` readonly flag to remove Maven warnings has been removed.
 
 == Thoughts
 
