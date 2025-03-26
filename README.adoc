@@ -54,6 +54,12 @@ management.observations.http.server.requests.write-trace-header=true
 
 We can now customize the `JobParametersConverter` used by Spring Batch by defining a bean of that type.
 
+=== Autoconfigured AsyncTaskExecutor alongside Executor bean
+
+Spring Boot can now be configured to autoconfigure an `AsyncTaskExecutor` even when an `Executor` bean is present by setting the `spring.task.execution.mode` property to `force`.
+
+When running in this mode, all integrations, including regular `@Async` processing use the autoconfigured executor, unless an `AsyncConfigurer` bean is defined.
+
 === Properties
 
 * A new `@ConditionalOnBooleanProperty` annotation has been added
