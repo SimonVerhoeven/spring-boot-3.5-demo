@@ -95,6 +95,7 @@ Which we can then leverage in our properties as:
 * Setting `server.servlet.session.cookie.same-site` or `server.reactive.session.cookie.same-site` to `omitted` will not omit the `SameSite` attribute can be omitted from the session cookie.
 * `spring.batch.jdbc.validate-transaction-state` allows us to configure whether the transaction state is validated with the default being true thus preserving the current behaviour.
 * `spring.ldap.referral` can be used to set the Spring LDAP referral mode.
+* `spring.kafka.consumer.max-poll-interval` allows uw to manage Kafka’s maximum delay between poll invocations.
 
 === Mappings actuator endpoint
 
