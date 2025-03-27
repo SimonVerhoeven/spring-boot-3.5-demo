@@ -121,6 +121,23 @@ Client side SSL support has been added for the following service connections:
 The `nativeTest` profile has been brought in sync with `native` to improve the multi-modules project experience.
 As with the `native` profile the Spring Boot the Spring Boot and Native Build tools plugin must be defined in the project for Native test execution to occur.
 
+=== Auto-configured TaskExecutor names
+
+The autoconfigured `TaskExecutor` is no longer with the taskExecutor` and `applicationTaskExecutor` bean names, but only the former.
+Given this, if you're requesting the `Executor` by name do not forget to adapt it to use `applicationTaskExecutor`.
+
+If you cannot change it, you can add the alias through a `BeanFactoryPostProcessor`:
+
+[source,java]
+----
+@Configuration
+public class RenamingConfiguration {
+	@Bean
+    static BeanFactoryPostProcessor taskExecutorAliasBeanFactoryPostProcessor() {
+        return (beanFactory) -> beanFactory.registerAlias("applicationTaskExecutor", "taskExecutor");
+    }
+}
+----
 
 === Varia
 
