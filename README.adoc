@@ -96,6 +96,8 @@ Which we can then leverage in our properties as:
 * `spring.batch.jdbc.validate-transaction-state` allows us to configure whether the transaction state is validated with the default being true thus preserving the current behaviour.
 * `spring.ldap.referral` can be used to set the Spring LDAP referral mode.
 * `spring.kafka.consumer.max-poll-interval` allows uw to manage Kafka’s maximum delay between poll invocations.
+* `spring.mvc.converters.preferred-json-mapper` has been deprecated in favour of `spring.http.converters.preferred-json-mapper`
+* `spring.codec.log-request-details` and `spring.codec.max-in-memory-size` have been deprecated in favour of the new `spring.http.codecs.log-request-details` and `spring.http.codecs.max-in-memory-size` properties respectively.
 
 === Mappings actuator endpoint
 
