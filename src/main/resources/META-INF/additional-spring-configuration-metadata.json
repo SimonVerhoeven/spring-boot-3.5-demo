@@ -1,9 +1,0 @@
-{
-  "ignored": {
-    "properties": [
-      {
-        "name": "some.property"
-      }
-    ]
-  }
-}
