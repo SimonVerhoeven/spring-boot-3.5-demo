@@ -35,6 +35,42 @@ If configured, we also need to adapt `management.prometheus.metrics.export.pushg
 
 == New
 
+=== Annotations to register `Filter`
+
+An annotation-based alternative to `FilterRegistrationBean` has been added.
+
+[source,java]
+----
+@Configuration(proxyBeanMethods = false)
+class SomeConfiguration {
+
+    @Bean
+    @FilterRegistration(name = "some-filter", urlPatterns = "/demo/*", order = 0)
+    SomeFilter someFilter() {
+        return new SomeFilter();
+    }
+
+}
+----
+
+=== Annotations to register `Servlet`
+
+An annotation-based alternative to `ServletRegistrationBean` has been added.
+
+[source,java]
+----
+@Configuration(proxyBeanMethods = false)
+class SomeConfiguration {
+
+    @Bean
+    @FilterRegistration(name = "some-servlet", urlPatterns = "/demo/*", order = 0)
+    SomeServlet someServlet() {
+        return new SomeServlet();
+    }
+
+}
+----
+
 === Structured logging
 
 We can now configure the format of the stack trace output through the `logging.structured.json.stacktrace.*` properties. It might for example be useful to limit the length dependent on your needs.
