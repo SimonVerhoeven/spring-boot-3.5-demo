@@ -206,7 +206,7 @@ public class RenamingConfiguration {
 * The `spring.groovy.template.configuration.\*` properties have been deprecated in favour of those under `spring.groovy.template.*`.
 * The Maven Mojo `BuildImage` readonly flag to remove Maven warnings has been removed.
 * `OtlpHttpLogRecordExporter`, `OtlpHttpSpanExporter`, `OtlpGrpcLogRecordExporter` and `OtlpGrpcSpanExporter` now have autoconfigured `MeterProvider` beans.
-* The unneeded `RECORD_COMPONENT` target has been removed from `@DefaultValue`
+* The unneeded `RECORD_COMPONENT` has been removed from `@DefaultValue`
 
 == Thoughts
 
