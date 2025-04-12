@@ -71,6 +71,12 @@ class SomeConfiguration {
 }
 ----
 
+=== Autoconfiguration for bean background initialization
+
+A `bootstrapExecutor` bean is now autoconfigured if there's none yet.
+This requires a bean with the name applicationTaskExecutor` in the context, which is the case out of the box if you haven't defined a custom `Executor` bean.
+This enables https://docs.spring.io/spring-framework/reference/core/beans/java/composing-configuration-classes.html#beans-java-startup-background[bean background initialization] out of the box. This feature allows us to single out specific beans for background initialization.
+
 === Structured logging
 
 We can now configure the format of the stack trace output through the `logging.structured.json.stacktrace.*` properties. It might for example be useful to limit the length dependent on your needs.
