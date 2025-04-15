@@ -102,6 +102,10 @@ Spring Boot can now be configured to autoconfigure an `AsyncTaskExecutor` even w
 
 When running in this mode, all integrations, including regular `@Async` processing use the autoconfigured executor, unless an `AsyncConfigurer` bean is defined.
 
+=== ECS Structured Logging JSON
+
+The nested format is now used for ECS structure logging to improve the compatibility with backends ingesting the JSON.
+
 === Properties
 
 * A new `@ConditionalOnBooleanProperty` annotation has been added
