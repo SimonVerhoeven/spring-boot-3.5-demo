@@ -222,6 +222,7 @@ public class RenamingConfiguration {
 * `RestClientAutoConfiguration` is now applied for reactive web applications that are using virtual threads and have a `applicationTaskExecutor` bean.
 ** The behavior of `FilterRegistrationBean` for empty dispatcher types has been adjusted so that passing an empty `DispatcherType` set into the `setDispatcherTypes` methods which would be passed through to the server, this behaviour has been altered to behaving as `setDispatcherTypes(null)`, which aligns it to the `FilterRegistration` annotation.
 * The autoconfigured `OtlpMeterRegistry` now applies any provided `OtlpMetricsSender` bean.
+* You can now set histogram-flavour and max-buckets per meter registry (https://docs.spring.io/spring-boot/reference/actuator/metrics.html#actuator.metrics.getting-started[See Metrics])
 
 
 == Thoughts
