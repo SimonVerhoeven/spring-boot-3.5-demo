@@ -221,6 +221,7 @@ public class RenamingConfiguration {
 * The autoconfigured `RestClientSsl` bean now enhances rather than overrules the configuration from `HttpClientProperties`.
 * `RestClientAutoConfiguration` is now applied for reactive web applications that are using virtual threads and have a `applicationTaskExecutor` bean.
 ** The behavior of `FilterRegistrationBean` for empty dispatcher types has been adjusted so that passing an empty `DispatcherType` set into the `setDispatcherTypes` methods which would be passed through to the server, this behaviour has been altered to behaving as `setDispatcherTypes(null)`, which aligns it to the `FilterRegistration` annotation.
+* The autoconfigured `OtlpMeterRegistry` now applies any provided `OtlpMetricsSender` bean.
 
 
 == Thoughts
