@@ -223,6 +223,7 @@ public class RenamingConfiguration {
 ** The behavior of `FilterRegistrationBean` for empty dispatcher types has been adjusted so that passing an empty `DispatcherType` set into the `setDispatcherTypes` methods which would be passed through to the server, this behaviour has been altered to behaving as `setDispatcherTypes(null)`, which aligns it to the `FilterRegistration` annotation.
 * The autoconfigured `OtlpMeterRegistry` now applies any provided `OtlpMetricsSender` bean.
 * You can now set histogram-flavour and max-buckets per meter registry (https://docs.spring.io/spring-boot/reference/actuator/metrics.html#actuator.metrics.getting-started[See Metrics])
+* The logging of, and if so the location of structured context data can now be logged through the new properties in `logging.structured.json.context`.
 
 
 == Thoughts
