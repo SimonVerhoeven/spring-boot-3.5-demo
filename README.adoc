@@ -187,6 +187,15 @@ public class RenamingConfiguration {
 }
 ----
 
+=== TestRestTemplate changes
+
+ The original `RestTemplate` settings are now also applied to the `TestRestTemplate`.
+The `HttpOption.ENABLE_REDIRECTS` option has also been deprecated.
+
+**Note:**
+
+In case this alteration causes issues, you can pick an alternative follow redirects strategy by using `TestRestTemplate.withRedirects(...)`.
+
 === Varia
 
 * `@ConditionalOnProperty` and `@ConditionalOnBooleanProperty` are now `@Repeatable` through `ConditionalOnProperties` and `@ConditionalOnBooleanProperties` respectively.
