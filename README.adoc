@@ -196,6 +196,15 @@ The `HttpOption.ENABLE_REDIRECTS` option has also been deprecated.
 
 In case this alteration causes issues, you can pick an alternative follow redirects strategy by using `TestRestTemplate.withRedirects(...)`.
 
+=== OAuth 2 client autoconfiguration
+
+The OAuth 2 Client autoconfiguration is now applied in more situations, and can be defined in a more granular manner.
+
+- `OAuth2ClientAutoConfiguration` configures OAuth 2 client related beans in non-reactive web application
+- `OAuth2ClientWebSecurityAutoConfiguration` configures OAuth 2 client based web security in a servlet web application
+- `ReactiveOAuth2ClientWebSecurityAutoConfiguration` configures OAuth 2 client based web security in a reactive web application
+- `ReactiveOAuth2ClientAutoConfiguration` configures reactive OAuth 2 client related beans in non servlet web application
+
 === Varia
 
 * `@ConditionalOnProperty` and `@ConditionalOnBooleanProperty` are now `@Repeatable` through `ConditionalOnProperties` and `@ConditionalOnBooleanProperties` respectively.
