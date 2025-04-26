@@ -106,6 +106,12 @@ When running in this mode, all integrations, including regular `@Async` processi
 
 The nested format is now used for ECS structure logging to improve the compatibility with backends ingesting the JSON.
 
+=== Cloud native buildpacks
+
+The default builder has been switched to `paketobuildpacks/builder-noble-java-tiny`.
+
+**Note: **: this image won't contain shell or other utilities, if you do need these you can use the `paketobuildpacks/ubuntu-noble-run-base:latest` image.
+
 === Properties
 
 * A new `@ConditionalOnBooleanProperty` annotation has been added
