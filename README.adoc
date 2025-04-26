@@ -110,7 +110,7 @@ The nested format is now used for ECS structure logging to improve the compatibi
 
 The default builder has been switched to `paketobuildpacks/builder-noble-java-tiny`.
 
-**Note: **: this image won't contain shell or other utilities, if you do need these you can use the `paketobuildpacks/ubuntu-noble-run-base:latest` image.
+**Note: **: this image won't contain a shell or other utilities, if you do need these you can use the `paketobuildpacks/ubuntu-noble-run-base` image.
 
 === Properties
 
