@@ -112,6 +112,15 @@ The default builder has been switched to `paketobuildpacks/builder-noble-java-ti
 
 **Note: **: this image won't contain a shell or other utilities, if you do need these you can use the `paketobuildpacks/ubuntu-noble-run-base` image.
 
+Additionally, the integration logging has also been enhanced.
+
+=== ClientHttpConnector Builder and Configuration Properties
+
+Global properties such as timeout- and redirect settings can now be used for `WebClient` which aligns it with the added support for blocking clients in Spring Boot 3.4.
+
+Users of `WebClient` can now use properties for global configuration such as timeouts and redirect settings.
+This feature aligns with the support that we added for blocking clients in Spring Boot 3.4 (see for reference https://docs.spring.io/spring-boot/reference/io/rest-client.html#io.rest-client.webclient.configuration[the webclient configuration documentation].
+
 === Properties
 
 * A new `@ConditionalOnBooleanProperty` annotation has been added
@@ -229,7 +238,6 @@ The OAuth 2 Client autoconfiguration is now applied in more situations, and can 
 * A https://docs.micrometer.io/micrometer/reference/reference/jvm.html#_java_21_metrics[VirtualThreadsMetrics] bean is now autoconfigured if `io.micrometer:micrometer-java21` is on the classpath
 * `EndpointRequest` for both servlet and reactive stacks now supports matching on HTTP method.
 * An `ObjectDirectoryMapper` bean is now autoconfigured and used internally by `LdapTemplate`.
-* The Cloud Native Buildpacks integration logging has been enhanced.
 * Logback and Log4j2 now use the console character set.
 * The `lldap/lldap` image can now be used with Docker Compose and Testcontainers, the latter through `LLdapContainer`
 * Zipkin's `URLConnectionSender` is no longer supported
