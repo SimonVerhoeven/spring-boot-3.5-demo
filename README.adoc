@@ -159,6 +159,7 @@ Which we can then leverage in our properties as:
 * `spring.mvc.converters.preferred-json-mapper` has been deprecated in favour of `spring.http.converters.preferred-json-mapper`
 * `spring.codec.log-request-details` and `spring.codec.max-in-memory-size` have been deprecated in favour of the new `spring.http.codecs.log-request-details` and `spring.http.codecs.max-in-memory-size` properties respectively.
 * Switching from `org.springframework.boot.autoconfigure.security.oauth2.client.servlet.OAuth2ClientAutoConfiguration` to `org.springframework.boot.autoconfigure.security.oauth2.client.OAuth2ClientAutoConfiguration`
+* `spring.test.print-condition-evaluation-report` can be used to configure whether test failure details should be printed.
 
 === Mappings actuator endpoint
 
