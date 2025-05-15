@@ -256,6 +256,8 @@ The OAuth 2 Client autoconfiguration is now applied in more situations, and can 
 * The autoconfigured `OtlpMeterRegistry` now applies any provided `OtlpMetricsSender` bean.
 * You can now set histogram-flavour and max-buckets per meter registry (https://docs.spring.io/spring-boot/reference/actuator/metrics.html#actuator.metrics.getting-started[See Metrics])
 * The logging of, and if so the location of structured context data can now be logged through the new properties in `logging.structured.json.context`.
+* We can now adapt `ConstraintViolations` to `MethodValidationResults` by setting the new `spring.validation.method.adapt-constraint-violations` property to `true`
+* The AWS Advanced JDBC Wrapper is now auto-detected from `jdbc:aws-wrapper:…`, thus we no longer need to configure `spring.datasource.driver-class-name`.
 
 
 == Thoughts
