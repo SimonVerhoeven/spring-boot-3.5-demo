@@ -13,6 +13,11 @@ There are some breaking changes that we need to keep in mind.
 
 As of version 3.5 the `spring-boot-parent` module is no longer published, so make sure that if you were using it that you replace it with your own dependency management!
 
+== Actuator `heapdump` endpoint default `NONE` access
+
+The default access for this actuator endpoint is now none to help prevent sensitive data from leaking.
+To use it, you now need to both expose it and configure access.
+
 === Boolean configuration properties
 
 In previous Spring Boot versions some `.enabled` properties treated any non-false value as true.
