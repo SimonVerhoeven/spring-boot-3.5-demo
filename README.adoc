@@ -165,6 +165,7 @@ Which we can then leverage in our properties as:
 * `spring.codec.log-request-details` and `spring.codec.max-in-memory-size` have been deprecated in favour of the new `spring.http.codecs.log-request-details` and `spring.http.codecs.max-in-memory-size` properties respectively.
 * Switching from `org.springframework.boot.autoconfigure.security.oauth2.client.servlet.OAuth2ClientAutoConfiguration` to `org.springframework.boot.autoconfigure.security.oauth2.client.OAuth2ClientAutoConfiguration`
 * `spring.test.print-condition-evaluation-report` can be used to configure whether test failure details should be printed.
+* `spring.groovy.template.configuration.` properties have been deprecated in favour of new & existing `spring.groovy.template.` ones. Please refer to the https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-3.5-Configuration-Changelog[changelog] for a full listing.
 
 === Mappings actuator endpoint
 
@@ -231,7 +232,7 @@ The OAuth 2 Client autoconfiguration is now applied in more situations, and can 
 * `@ConditionalOnProperty` and `@ConditionalOnBooleanProperty` are now `@Repeatable` through `ConditionalOnProperties` and `@ConditionalOnBooleanProperties` respectively.
 * Vibur DBCP Connection pool using a DataSourceBuilder is now supported
 * Spring Boot Actuator now also publishes metrics for SSL bundles including the chain count with their status and how long remains into each certificate chain expires
-* If there's a `TaskDecorator` bean is present it will now be associated with scheduled tasks.
+* If there's a `TaskDecorator` bean present it will now be associated with scheduled tasks.
 * The `ThreadPoolTaskSchedulerBuilder` class has been updated so that it is now applied for programmatic schedulers created by the autoconfigured builder
 * Jackson modules that were added before the autoconfiguration was executed rather than overriding them.
 * The actuator’s process info contributor now contains virtual thread information when running on JDK 24 or later.
