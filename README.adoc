@@ -3,7 +3,7 @@
 :toc-placement:
 :toclevels: 3
 
-Spring Boot 3.5 released on
+Spring Boot 3.5 released on the 25th of May 2025.
 
 == Upgrading
 
@@ -272,4 +272,4 @@ Spring Boot 3.5 continues the push to make its configuration more consistent and
 
 == References
 
-* https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-3.4-Release-Notes[The official release notes]
+* https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-3.5-Release-Notes[The official release notes]
